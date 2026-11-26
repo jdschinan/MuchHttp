@@ -17,4 +17,8 @@
         <PackageReference Include="Meziantou.Analyzer" Version="3.0.291"/>
     </ItemGroup>
 
+    <ItemGroup>
+        <AdditionalFiles Include="CodeMetricsConfig.txt"/>
+    </ItemGroup>
+
 </Project>
