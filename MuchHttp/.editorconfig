@@ -80,3 +80,5 @@ dotnet_diagnostic.CA1515.severity = none # Error CA1515 : Because an application
 dotnet_diagnostic.CA1062.severity = none # Error CA1062 : In externally visible method 'LoadTestResult.LoadTestResult(IReadOnlyCollection<RequestResult> requestResults)', validate parameter 'requestResults' is non-null before using it.
 dotnet_diagnostic.CA1031.severity = none # Error CA1031 : Modify 'ProcessRequestAsync' to catch a more specific allowed exception type, or rethrow the exception 
 dotnet_diagnostic.CA2007.severity = none # Error CA2007 : Consider calling ConfigureAwait on the awaited task
+
+dotnet_diagnostic.MA0004.severity = none # Error MA0004: Use Task.ConfigureAwait(false) if the current SynchronizationContext is not needed
