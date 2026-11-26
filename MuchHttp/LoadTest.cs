@@ -14,7 +14,7 @@ public class LoadTest(HttpClient httpClient, Uri url, int concurrentRequests, in
         var remainingRequests = new ConcurrentCounter(totalRequests);
         var requestResults = new ConcurrentBag<RequestResult>();
 
-        CheckConnection();
+        await CheckConnectionAsync();
 
         var updateProgressTask = UpdateProgressAsync();
         var workerTasks = Enumerable.Repeat(ProcessRequestsAsync, _concurrentRequests)
@@ -69,8 +69,8 @@ public class LoadTest(HttpClient httpClient, Uri url, int concurrentRequests, in
         }
     }
 
-    private void CheckConnection()
+    private async Task CheckConnectionAsync()
     {
-        httpClient.GetAsync(url);
+        await httpClient.GetAsync(url);
     }
 }
