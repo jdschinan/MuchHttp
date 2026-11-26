@@ -55,7 +55,7 @@ namespace MuchHttp
             try
             {
                 using var request = new HttpRequestMessage(HttpMethod.Get, url);
-                var response = httpClient.Send(request);
+                var response = await httpClient.SendAsync(request);
                 stopwatch.Stop();
 
                 return response.IsSuccessStatusCode
