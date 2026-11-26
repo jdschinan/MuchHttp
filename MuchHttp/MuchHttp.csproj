@@ -18,6 +18,10 @@
     </ItemGroup>
 
     <ItemGroup>
+        <ProjectReference Include="../MuchHttp.Analyzers/MuchHttp.Analyzers.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false"/>
+    </ItemGroup>
+
+    <ItemGroup>
         <AdditionalFiles Include="CodeMetricsConfig.txt"/>
     </ItemGroup>
 
