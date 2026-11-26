@@ -82,3 +82,8 @@ dotnet_diagnostic.CA1031.severity = none # Error CA1031 : Modify 'ProcessRequest
 dotnet_diagnostic.CA2007.severity = none # Error CA2007 : Consider calling ConfigureAwait on the awaited task
 
 dotnet_diagnostic.MA0004.severity = none # Error MA0004: Use Task.ConfigureAwait(false) if the current SynchronizationContext is not needed
+
+dotnet_diagnostic.CA1501.severity = error # Error CA1501 : Avoid excessive inheritance | Default threshold 5
+dotnet_diagnostic.CA1502.severity = error # Error CA1502 : Avoid excessive complexity | Default threshold 25
+dotnet_diagnostic.CA1505.severity = error # Error CA1505 : Avoid unmaintainable code (maintainability index: lines of code, program volume, and cyclomatic complexity) | Default threshold 10 (Range: 0-100)
+dotnet_diagnostic.CA1506.severity = error # Error CA1506 : Avoid excessive class coupling | Default threshold Types: 95  Other symbols: 40
